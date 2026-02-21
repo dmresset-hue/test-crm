@@ -1,0 +1,15 @@
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #1f2937;
+  background-color: #f9fafb;
+}
+body { margin: 0; }
+.page { padding: 24px; }
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+.grid { display: grid; gap: 16px; }
+.grid-2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+input, select, textarea, button { padding: 10px; border-radius: 6px; border: 1px solid #d1d5db; font-size: 14px; }
+button { background: #2563eb; color: #fff; border: none; cursor: pointer; }
+button.secondary { background: #4b5563; }
+nav { display: flex; gap: 12px; padding: 12px 24px; background: #111827; color: white; }
+nav a { color: #f3f4f6; text-decoration: none; }
